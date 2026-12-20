@@ -1,0 +1,6 @@
+{
+  "name": "SCIENCE TODAY",
+  "description": "A modern digital science magazine exploring discoveries in space, artificial intelligence, technology, environment, and health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
